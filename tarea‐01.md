@@ -4,6 +4,15 @@ Dennis Sigcho
 
 # Lenguajes de programación
 ## Python
+| Aspecto | Información |
+|---|---|
+| Año de creación | |
+| Creador o institución | |
+| ¿Para qué fue creado? | |
+| Característica principal | |
+| ¿Para qué se utiliza actualmente? | |
+| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
+| Ejemplo de uso | |
 **Año de creación**
 
 1991
